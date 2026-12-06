@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-06T14:08:53.752238Z",
+ "generated_at": "2026-12-06T14:11:28.441460Z",
  "last_successful_update_at": "2026-12-06T14:08:53.752240Z",
  "counts": {
   "models": 3,
   "repos": 30,
   "articles": 40,
-  "briefs": 0,
+  "briefs": 1,
   "activities": 1
  },
  "models": [
@@ -1437,7 +1437,64 @@
    "is_preprint": false
   }
  ],
- "briefs": [],
+ "briefs": [
+  {
+   "id": "brief-2026-12-06",
+   "date": "2026-12-06",
+   "coverage_start": "2026-12-05T00:00:00Z",
+   "coverage_end": "2026-12-06T14:08:53Z",
+   "highlights": [
+    {
+     "title": "OpenAI + Anthropic joint cryptography statement",
+     "why": "Both frontier labs jointly reported weaknesses in some widely used online cryptography and backed faster NIST adoption — a rare coordinated disclosure between direct competitors.",
+     "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+     "title": "Qwen 4 arrives on-device (via Hugging Face)",
+     "why": "Alibaba's Qwen line continues its on-device push with Qwen 4, announced on the Hugging Face blog.",
+     "source_url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+     "title": "OpenAI expands AI access for California public servants",
+     "why": "Eligible California agencies can get ChatGPT Enterprise with no monthly platform fee per user — public-sector distribution moves mainstream.",
+     "source_url": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+     "title": "arXiv: diffusion acceleration + world models under 50 GPU-hours",
+     "why": "Fresh cs.AI preprints show continued work on inference efficiency (LiteCa) and expressive video world models trained cheaply.",
+     "source_url": "https://arxiv.org/abs/2612.06312v1"
+    }
+   ],
+   "trends": [
+    "On-device/edge models keep shipping (Qwen 4, Ash physical-AI model, sub-1B VLMs) — verifiable from today's Hugging Face feed.",
+    "Frontier labs coordinating on shared safety infrastructure (joint cryptography disclosure) rather than only competing."
+   ],
+   "verified_facts": [
+    "OpenAI and Anthropic issued a joint statement on cryptography weaknesses (OpenAI News, 2026-12-05).",
+    "Qwen 4 was announced via the Hugging Face blog (2026-12-04).",
+    "GitHub snapshot: top AI repos by stars this cycle led by affaan-m/ECC (317k)."
+   ],
+   "interpretation": [
+    "Edge/on-device inference is consolidating as a first-class deployment target, not just a research curiosity.",
+    "Coordinated lab-to-lab safety disclosures may become a recurring pattern as capabilities grow."
+   ],
+   "sources": [
+    {
+     "name": "OpenAI News",
+     "url": "https://openai.com/news/rss.xml"
+    },
+    {
+     "name": "Hugging Face Blog",
+     "url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+     "name": "arXiv cs.AI",
+     "url": "https://export.arxiv.org/api/query?search_query=cat:cs.AI"
+    }
+   ],
+   "published_at": "2026-12-06T14:11:28.441440Z"
+  }
+ ],
  "activities": [
   {
    "id": "act-2026-12-06-e95d79",
