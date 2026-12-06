@@ -1,51 +1,68 @@
 import { useEffect, useMemo, useState } from 'react';
+import { Search, ExternalLink, Cpu, CalendarDays, ShieldCheck } from 'lucide-react';
 import { loadData, fmtDate, nd } from '../lib/data';
 import type { PulseData } from '../lib/types';
-import { Panel, Empty } from '../components/Layout';
+import { Panel, Empty, PageHead, Reveal, Badge, Skeleton, SourceLink } from '../components/ui';
+import { Field, ChipButton } from '../components/ui-extra';
 
 export default function Models() {
   const [d, setD] = useState<PulseData | null>(null);
-  const [q, setQ] = useState(''); const [provider, setProvider] = useState('all');
+  const [q, setQ] = useState('');
+  const [provider, setProvider] = useState('all');
   useEffect(() => { loadData().then(setD); }, []);
   const providers = useMemo(() => ['all', ...new Set((d?.models ?? []).map(m => m.provider))], [d]);
   const rows = (d?.models ?? []).filter(m =>
     (provider === 'all' || m.provider === provider) &&
     (m.name + m.provider + m.description).toLowerCase().includes(q.toLowerCase()));
-  if (!d) return <p className="text-slate-400">Loading…</p>;
+  if (!d) return <Skeleton />;
   return (
-    <div className="space-y-5">
-      <h1 className="text-3xl font-extrabold text-white">AI Model Explorer</h1>
-      <p className="text-sm text-slate-400">Unknown fields show “Not disclosed” — never guessed. Weights license and API availability are kept distinct.</p>
-      <div className="flex flex-wrap gap-2">
-        <label className="sr-only" htmlFor="mq">Search models</label>
-        <input id="mq" value={q} onChange={e => setQ(e.target.value)} placeholder="Search models, providers…" className="w-full sm:w-72 rounded-xl border border-slate-700 bg-[#0d1220] px-3 py-2 text-sm text-slate-100" />
-        <label className="sr-only" htmlFor="mp">Provider</label>
-        <select id="mp" value={provider} onChange={e => setProvider(e.target.value)} className="rounded-xl border border-slate-700 bg-[#0d1220] px-3 py-2 text-sm">
-          {providers.map(p => <option key={p} value={p}>{p === 'all' ? 'All providers' : p}</option>)}
-        </select>
-      </div>
+    <div className="space-y-7">
+      <PageHead eyebrow="Model intelligence" title="AI Model Explorer" sub="Unknown fields show “Not disclosed” — never guessed. Weights license and API availability are kept distinct." />
+      <Panel className="!p-4">
+        <div className="grid gap-3 sm:grid-cols-[1fr_auto]">
+          <Field label="Search models" htmlFor="mq">
+            <div className="relative">
+              <Search size={15} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-faint" aria-hidden />
+              <input id="mq" value={q} onChange={e => setQ(e.target.value)} placeholder="Search models, providers…" className="field !pl-9" />
+            </div>
+          </Field>
+          <div>
+            <p className="mb-1.5 text-[11px] font-medium uppercase tracking-[0.14em] text-faint">Provider</p>
+            <div className="flex flex-wrap gap-1.5">{providers.map(p => <ChipButton key={p} active={provider === p} onClick={() => setProvider(p)}>{p === 'all' ? 'All' : p}</ChipButton>)}</div>
+          </div>
+        </div>
+      </Panel>
       {rows.length === 0
         ? <Empty title="No models match" body="No verified model records match this filter yet. Try clearing the search." />
-        : <div className="grid gap-4 md:grid-cols-2">{rows.map(m => (
-          <Panel key={m.id}>
-            <div className="flex items-start justify-between gap-3">
-              <h2 className="font-bold text-white">{m.name}</h2>
-              <span className="rounded-full bg-violet-600/20 px-2 py-0.5 text-[11px] font-medium text-violet-200">{m.provider}</span>
-            </div>
-            <p className="mt-2 text-sm text-slate-400">{m.description}</p>
-            <dl className="mt-3 grid grid-cols-2 gap-x-4 gap-y-1.5 text-xs">
-              <dt className="text-slate-500">Announced</dt><dd className="text-slate-300">{fmtDate(m.announcement_date)}</dd>
-              <dt className="text-slate-500">Released</dt><dd className="text-slate-300">{fmtDate(m.release_date)}</dd>
-              <dt className="text-slate-500">Context</dt><dd className="text-slate-300">{m.context_tokens ? `${m.context_tokens.toLocaleString()} tokens` : 'Not disclosed'}</dd>
-              <dt className="text-slate-500">Parameters</dt><dd className="text-slate-300">{nd(m.total_parameters)}</dd>
-              <dt className="text-slate-500">License ({m.license_type})</dt><dd className="text-slate-300">{nd(m.license)}</dd>
-              <dt className="text-slate-500">Checked</dt><dd className="text-slate-300">{fmtDate(m.last_checked_at)}</dd>
-            </dl>
-            {m.capabilities.length > 0 && <div className="mt-3 flex flex-wrap gap-1.5">{m.capabilities.map(c => <span key={c} className="rounded-full border border-slate-700 px-2 py-0.5 text-[11px] text-slate-300">{c}</span>)}</div>}
-            {m.pricing.length > 0 && <p className="mt-3 text-xs text-slate-400">{m.pricing.map(p => `${p.provider}: ${p.input_per_mtok_usd ?? '?'} in / ${p.output_per_mtok_usd ?? '?'} out USD per 1M tokens (${fmtDate(p.checked_at)})`).join(' · ')}</p>}
-            <div className="mt-3 space-x-3 text-xs">{m.sources.map((s, i) => <a key={i} href={s.url} target="_blank" rel="noreferrer" className="text-cyan-300 underline">{s.name}</a>)}</div>
-          </Panel>))}
-        </div>}
+        : <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+            {rows.map((m, i) => (
+              <Reveal key={m.id} delay={Math.min(i * 0.04, 0.2)}>
+                <Panel hover className="flex h-full flex-col">
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="flex items-center gap-2.5">
+                      <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl border border-accent/25 bg-accent/10 font-display text-sm font-semibold text-accent">{m.name.slice(0, 2).toUpperCase()}</span>
+                      <h2 className="card-title">{m.name}</h2>
+                    </div>
+                    <Badge tone="accent">{m.provider}</Badge>
+                  </div>
+                  <p className="muted mt-3 line-clamp-3 text-sm leading-relaxed">{m.description}</p>
+                  <dl className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2.5 border-t border-line/60 pt-4 text-xs">
+                    <dt className="faint flex items-center gap-1"><CalendarDays size={11} />Announced</dt><dd className="font-mono text-fg">{fmtDate(m.announcement_date)}</dd>
+                    <dt className="faint">Released</dt><dd className="font-mono text-fg">{fmtDate(m.release_date)}</dd>
+                    <dt className="faint flex items-center gap-1"><Cpu size={11} />Context</dt><dd className="font-mono text-fg">{m.context_tokens ? `${m.context_tokens.toLocaleString()}` : '—'}</dd>
+                    <dt className="faint">Parameters</dt><dd className="truncate text-fg">{nd(m.total_parameters)}</dd>
+                    <dt className="faint flex items-center gap-1"><ShieldCheck size={11} />License</dt><dd className="truncate text-fg">{nd(m.license)}</dd>
+                    <dt className="faint">Checked</dt><dd className="font-mono text-fg">{fmtDate(m.last_checked_at)}</dd>
+                  </dl>
+                  {m.capabilities.length > 0 && <div className="mt-4 flex flex-wrap gap-1.5">{m.capabilities.map(c => <Badge key={c}>{c}</Badge>)}</div>}
+                  {m.pricing.length > 0 && <p className="faint mt-3 font-mono text-[10px] leading-relaxed">{m.pricing.map(p => `${p.provider}: $${p.input_per_mtok_usd ?? '?'} in / $${p.output_per_mtok_usd ?? '?'} out per 1M`).join(' · ')}</p>}
+                  <div className="mt-auto flex flex-wrap gap-x-3 gap-y-1 border-t border-line/60 pt-3 text-xs">
+                    {m.sources.map((s, k) => <SourceLink key={k} href={s.url}>{s.name}<ExternalLink size={11} /></SourceLink>)}
+                  </div>
+                </Panel>
+              </Reveal>
+            ))}
+          </div>}
     </div>
   );
 }

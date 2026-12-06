@@ -30,6 +30,6 @@ test('models page search filters cards', async ({ page }) => {
 
 test('news page category chips filter', async ({ page }) => {
   await page.goto('/#/news');
-  await page.getByRole('button', { name: /^research$/i }).click();
+  await page.getByRole('button', { name: /^filter research$/i }).click();
   await expect(page.getByText(/preprint/i).first()).toBeVisible();
 });
