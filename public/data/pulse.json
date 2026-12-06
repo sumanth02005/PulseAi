@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06T14:11:56.621222Z",
+ "generated_at": "2026-12-06T14:19:14.124671Z",
  "last_successful_update_at": "2026-12-06T14:08:53.752240Z",
  "counts": {
   "models": 3,
   "repos": 30,
   "articles": 40,
   "briefs": 1,
-  "activities": 2
+  "activities": 3
  },
  "models": [
   {
@@ -1496,6 +1496,17 @@
   }
  ],
  "activities": [
+  {
+   "id": "act-2026-12-06-f6d839",
+   "run_id": "job-9eeb59c4",
+   "task_type": "deployment",
+   "started_at": "2026-12-06T14:19:14.124659Z",
+   "finished_at": "2026-12-06T14:19:14.124663Z",
+   "status": "success",
+   "action_summary": "Production deployment dpl_4Uers43eRQkobRy8a63vr4FVJpLV live at pulse-ai-hermes-1fff.vercel.app; Playwright 9/9 against production URL; SSO protection disabled for public access.",
+   "evidence_links": [],
+   "metrics": null
+  },
   {
    "id": "act-2026-12-06-b37a2f",
    "run_id": "job-19922a1f",
