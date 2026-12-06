@@ -1,0 +1,67 @@
+github:
+  api_base: https://api.github.com
+  token_env: GITHUB_TOKEN
+  searches:
+    - query: "topic:llm stars:>5000"
+      limit: 15
+    - query: "topic:ai-agents stars:>1000"
+      limit: 10
+    - query: "topic:rag stars:>1000"
+      limit: 10
+    - query: "topic:inference stars:>1000"
+      limit: 5
+news_feeds:
+  - { name: "Hugging Face Blog", url: "https://huggingface.co/blog/feed.xml", category: research }
+  - { name: "arXiv cs.AI", url: "https://export.arxiv.org/api/query?search_query=cat:cs.AI&sortBy=submittedDate&sortOrder=descending&max_results=12", category: research, format: arxiv }
+  - { name: "MIT Technology Review AI", url: "https://www.technologyreview.com/feed/", category: news }
+  - { name: "The Verge AI", url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", category: news }
+  - { name: "OpenAI", url: "https://openai.com/news/rss.xml", category: model }
+  - { name: "Google DeepMind", url: "https://deepmind.google/blog/rss.xml", category: model }
+models:
+  curated:
+    - id: qwen3
+      name: "Qwen3"
+      provider: "Alibaba"
+      announcement_date: "2025-04-28"
+      release_date: null
+      description: "Qwen3 series open-weight reasoning-capable language models."
+      capabilities: [text-generation, reasoning]
+      license: "Apache-2.0 (weights)"
+      license_type: weights
+      context_tokens: 131072
+      total_parameters: "0.6B–235B (series)"
+      pricing: []
+      sources:
+        - { name: "Qwen blog", url: "https://qwenlm.github.io/blog/qwen3/", retrieved_at: "2026-12-06T00:00:00Z" }
+        - { name: "Hugging Face Qwen/Qwen3-235B-A22B", url: "https://huggingface.co/Qwen/Qwen3-235B-A22B", retrieved_at: "2026-12-06T00:00:00Z" }
+      last_checked_at: "2026-12-06T00:00:00Z"
+    - id: deepseek-v3
+      name: "DeepSeek V3"
+      provider: "DeepSeek"
+      announcement_date: "2024-12-26"
+      release_date: null
+      description: "Mixture-of-experts LLM from DeepSeek."
+      capabilities: [text-generation, code]
+      license: "Model License (weights)"
+      license_type: weights
+      context_tokens: 131072
+      total_parameters: "671B total / 37B active"
+      pricing: []
+      sources:
+        - { name: "DeepSeek API docs", url: "https://api-docs.deepseek.com/", retrieved_at: "2026-12-06T00:00:00Z" }
+      last_checked_at: "2026-12-06T00:00:00Z"
+    - id: llama4
+      name: "Llama 4"
+      provider: "Meta"
+      announcement_date: "2025-04-05"
+      release_date: null
+      description: "Multimodal Llama 4 family (Scout and Maverick)."
+      capabilities: [multimodal, text-generation]
+      license: "Llama Community License"
+      license_type: unknown
+      context_tokens: 1048576
+      total_parameters: "17B active (Scout/Maverick)"
+      pricing: []
+      sources:
+        - { name: "Meta AI blog", url: "https://ai.meta.com/blog/llama-4-multimodal-intelligence/", retrieved_at: "2026-12-06T00:00:00Z" }
+      last_checked_at: "2026-12-06T00:00:00Z"
