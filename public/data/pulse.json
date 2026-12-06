@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06T14:19:14.124671Z",
+ "generated_at": "2026-12-06T14:29:43.930093Z",
  "last_successful_update_at": "2026-12-06T14:08:53.752240Z",
  "counts": {
   "models": 3,
   "repos": 30,
   "articles": 40,
   "briefs": 1,
-  "activities": 3
+  "activities": 4
  },
  "models": [
   {
@@ -1496,6 +1496,17 @@
   }
  ],
  "activities": [
+  {
+   "id": "act-2026-12-06-ab1e35",
+   "run_id": "job-98eeb6ef",
+   "task_type": "timezone-ist",
+   "started_at": "2026-12-06T14:29:43.930080Z",
+   "finished_at": "2026-12-06T14:29:43.930083Z",
+   "status": "success",
+   "action_summary": "All displayed timestamps converted to IST (Asia/Kolkata): fmtDate/fmtWhen in src/lib/data.ts now render with timeZone Asia/Kolkata + IST label. Storage remains UTC ISO (display conversion only). Verified live: bundle has 0 UTC refs, production Playwright shows IST x3, UTC x0, suite 9/9.",
+   "evidence_links": [],
+   "metrics": null
+  },
   {
    "id": "act-2026-12-06-f6d839",
    "run_id": "job-9eeb59c4",
