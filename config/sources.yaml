@@ -2,66 +2,298 @@ github:
   api_base: https://api.github.com
   token_env: GITHUB_TOKEN
   searches:
-    - query: "topic:llm stars:>5000"
-      limit: 15
-    - query: "topic:ai-agents stars:>1000"
-      limit: 10
-    - query: "topic:rag stars:>1000"
-      limit: 10
-    - query: "topic:inference stars:>1000"
-      limit: 5
+  - query: topic:llm stars:>5000
+    limit: 15
+  - query: topic:ai-agents stars:>1000
+    limit: 10
+  - query: topic:rag stars:>1000
+    limit: 10
+  - query: topic:inference stars:>1000
+    limit: 5
 news_feeds:
-  - { name: "Hugging Face Blog", url: "https://huggingface.co/blog/feed.xml", category: research }
-  - { name: "arXiv cs.AI", url: "https://export.arxiv.org/api/query?search_query=cat:cs.AI&sortBy=submittedDate&sortOrder=descending&max_results=12", category: research, format: arxiv }
-  - { name: "MIT Technology Review AI", url: "https://www.technologyreview.com/feed/", category: news }
-  - { name: "The Verge AI", url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", category: news }
-  - { name: "OpenAI", url: "https://openai.com/news/rss.xml", category: model }
-  - { name: "Google DeepMind", url: "https://deepmind.google/blog/rss.xml", category: model }
+- name: Hugging Face Blog
+  url: https://huggingface.co/blog/feed.xml
+  category: research
+- name: arXiv cs.AI
+  url: https://export.arxiv.org/api/query?search_query=cat:cs.AI&sortBy=submittedDate&sortOrder=descending&max_results=12
+  category: research
+  format: arxiv
+- name: MIT Technology Review AI
+  url: https://www.technologyreview.com/feed/
+  category: news
+- name: The Verge AI
+  url: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+  category: news
+- name: OpenAI
+  url: https://openai.com/news/rss.xml
+  category: model
+- name: Google DeepMind
+  url: https://deepmind.google/blog/rss.xml
+  category: model
 models:
   curated:
-    - id: qwen3
-      name: "Qwen3"
-      provider: "Alibaba"
-      announcement_date: "2025-04-28"
-      release_date: null
-      description: "Qwen3 series open-weight reasoning-capable language models."
-      capabilities: [text-generation, reasoning]
-      license: "Apache-2.0 (weights)"
-      license_type: weights
-      context_tokens: 131072
-      total_parameters: "0.6B–235B (series)"
-      pricing: []
-      sources:
-        - { name: "Qwen blog", url: "https://qwenlm.github.io/blog/qwen3/", retrieved_at: "2026-12-06T00:00:00Z" }
-        - { name: "Hugging Face Qwen/Qwen3-235B-A22B", url: "https://huggingface.co/Qwen/Qwen3-235B-A22B", retrieved_at: "2026-12-06T00:00:00Z" }
-      last_checked_at: "2026-12-06T00:00:00Z"
-    - id: deepseek-v3
-      name: "DeepSeek V3"
-      provider: "DeepSeek"
-      announcement_date: "2024-12-26"
-      release_date: null
-      description: "Mixture-of-experts LLM from DeepSeek."
-      capabilities: [text-generation, code]
-      license: "Model License (weights)"
-      license_type: weights
-      context_tokens: 131072
-      total_parameters: "671B total / 37B active"
-      pricing: []
-      sources:
-        - { name: "DeepSeek API docs", url: "https://api-docs.deepseek.com/", retrieved_at: "2026-12-06T00:00:00Z" }
-      last_checked_at: "2026-12-06T00:00:00Z"
-    - id: llama4
-      name: "Llama 4"
-      provider: "Meta"
-      announcement_date: "2025-04-05"
-      release_date: null
-      description: "Multimodal Llama 4 family (Scout and Maverick)."
-      capabilities: [multimodal, text-generation]
-      license: "Llama Community License"
-      license_type: unknown
-      context_tokens: 1048576
-      total_parameters: "17B active (Scout/Maverick)"
-      pricing: []
-      sources:
-        - { name: "Meta AI blog", url: "https://ai.meta.com/blog/llama-4-multimodal-intelligence/", retrieved_at: "2026-12-06T00:00:00Z" }
-      last_checked_at: "2026-12-06T00:00:00Z"
+  - id: qwen3
+    name: Qwen3
+    provider: Alibaba
+    announcement_date: '2025-04-28'
+    release_date: null
+    description: Qwen3 series open-weight reasoning-capable language models.
+    capabilities:
+    - text-generation
+    - reasoning
+    license: Apache-2.0 (weights)
+    license_type: weights
+    context_tokens: 131072
+    total_parameters: "0.6B\u2013235B (series)"
+    pricing: []
+    sources:
+    - name: Qwen blog
+      url: https://qwenlm.github.io/blog/qwen3/
+      retrieved_at: '2026-12-06T00:00:00Z'
+    - name: Hugging Face Qwen/Qwen3-235B-A22B
+      url: https://huggingface.co/Qwen/Qwen3-235B-A22B
+      retrieved_at: '2026-12-06T00:00:00Z'
+    last_checked_at: '2026-12-06T00:00:00Z'
+  - id: deepseek-v3
+    name: DeepSeek V3
+    provider: DeepSeek
+    announcement_date: '2024-12-26'
+    release_date: null
+    description: Mixture-of-experts LLM from DeepSeek.
+    capabilities:
+    - text-generation
+    - code
+    license: Model License (weights)
+    license_type: weights
+    context_tokens: 131072
+    total_parameters: 671B total / 37B active
+    pricing: []
+    sources:
+    - name: DeepSeek API docs
+      url: https://api-docs.deepseek.com/
+      retrieved_at: '2026-12-06T00:00:00Z'
+    last_checked_at: '2026-12-06T00:00:00Z'
+  - id: llama4
+    name: Llama 4
+    provider: Meta
+    announcement_date: '2025-04-05'
+    release_date: null
+    description: Multimodal Llama 4 family (Scout and Maverick).
+    capabilities:
+    - multimodal
+    - text-generation
+    license: Llama Community License
+    license_type: unknown
+    context_tokens: 1048576
+    total_parameters: 17B active (Scout/Maverick)
+    pricing: []
+    sources:
+    - name: Meta AI blog
+      url: https://ai.meta.com/blog/llama-4-multimodal-intelligence/
+      retrieved_at: '2026-12-06T00:00:00Z'
+    last_checked_at: '2026-12-06T00:00:00Z'
+  - id: gpt-5
+    name: GPT-5
+    provider: OpenAI
+    announcement_date: '2025-08-07'
+    release_date: '2025-08-07'
+    description: OpenAI flagship reasoning model with unified thinking, coding and agentic capabilities.
+    capabilities:
+    - text-generation
+    - reasoning
+    - code
+    - multimodal
+    license: Proprietary (API)
+    license_type: api
+    context_tokens: 400000
+    total_parameters: null
+    pricing: []
+    sources:
+    - name: 'OpenAI: Introducing GPT-5'
+      url: https://openai.com/index/introducing-gpt-5/
+      retrieved_at: '2026-12-06T00:00:00Z'
+    - name: OpenAI GPT-5 API docs
+      url: https://platform.openai.com/docs/models/gpt-5
+      retrieved_at: '2026-12-06T00:00:00Z'
+    last_checked_at: '2026-12-06T00:00:00Z'
+  - id: gpt-oss-120b
+    name: gpt-oss-120b
+    provider: OpenAI
+    announcement_date: '2025-08-04'
+    release_date: '2025-08-04'
+    description: Open-weight reasoning MoE model from OpenAI, released under Apache-2.0.
+    capabilities:
+    - text-generation
+    - reasoning
+    - code
+    license: Apache-2.0 (weights)
+    license_type: weights
+    context_tokens: 131072
+    total_parameters: 117B total / ~5B active
+    pricing: []
+    sources:
+    - name: Hugging Face openai/gpt-oss-120b
+      url: https://huggingface.co/openai/gpt-oss-120b
+      retrieved_at: '2026-12-06T00:00:00Z'
+    last_checked_at: '2026-12-06T00:00:00Z'
+  - id: claude-sonnet-4-5
+    name: Claude Sonnet 4.5
+    provider: Anthropic
+    announcement_date: '2025-09-29'
+    release_date: '2025-09-29'
+    description: Anthropic frontier coding and agent model; 200K context standard, 1M in beta configuration.
+    capabilities:
+    - text-generation
+    - reasoning
+    - code
+    - multimodal
+    license: Proprietary (API)
+    license_type: api
+    context_tokens: 200000
+    total_parameters: null
+    pricing: []
+    sources:
+    - name: 'Anthropic: Introducing Claude Sonnet 4.5'
+      url: https://www.anthropic.com/news/claude-sonnet-4-5
+      retrieved_at: '2026-12-06T00:00:00Z'
+    last_checked_at: '2026-12-06T00:00:00Z'
+  - id: gemini-2-5-pro
+    name: Gemini 2.5 Pro
+    provider: Google
+    announcement_date: '2025-06-17'
+    release_date: '2025-06-17'
+    description: Google thinking model with 1M-token input window for long-context reasoning, code and multimodal tasks.
+    capabilities:
+    - text-generation
+    - reasoning
+    - code
+    - multimodal
+    license: Proprietary (API)
+    license_type: api
+    context_tokens: 1048576
+    total_parameters: null
+    pricing: []
+    sources:
+    - name: 'Google AI: Gemini 2.5 Pro docs'
+      url: https://ai.google.dev/gemini-api/docs/models/gemini-2.5-pro
+      retrieved_at: '2026-12-06T00:00:00Z'
+    - name: Google DeepMind Gemini
+      url: https://deepmind.google/technologies/gemini/
+      retrieved_at: '2026-12-06T00:00:00Z'
+    last_checked_at: '2026-12-06T00:00:00Z'
+  - id: deepseek-r1
+    name: DeepSeek R1
+    provider: DeepSeek
+    announcement_date: '2025-01-20'
+    release_date: '2025-01-20'
+    description: Open-weight reasoning MoE trained with large-scale reinforcement learning; MIT licensed weights.
+    capabilities:
+    - text-generation
+    - reasoning
+    license: MIT (weights)
+    license_type: weights
+    context_tokens: 131072
+    total_parameters: 671B total / 37B active
+    pricing: []
+    sources:
+    - name: Hugging Face deepseek-ai/DeepSeek-R1
+      url: https://huggingface.co/deepseek-ai/DeepSeek-R1
+      retrieved_at: '2026-12-06T00:00:00Z'
+    last_checked_at: '2026-12-06T00:00:00Z'
+  - id: mistral-large-3
+    name: Mistral Large 3
+    provider: Mistral AI
+    announcement_date: '2025-11-28'
+    release_date: null
+    description: Mistral flagship open-weight MoE under Apache-2.0 with a 256K context window.
+    capabilities:
+    - text-generation
+    - multimodal
+    license: Apache-2.0 (weights)
+    license_type: weights
+    context_tokens: 262144
+    total_parameters: 675B
+    pricing: []
+    sources:
+    - name: Hugging Face mistralai/Mistral-Large-3-675B-Instruct-2512
+      url: https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512
+      retrieved_at: '2026-12-06T00:00:00Z'
+    last_checked_at: '2026-12-06T00:00:00Z'
+  - id: gemma-3
+    name: Gemma 3
+    provider: Google
+    announcement_date: '2025-03-01'
+    release_date: '2025-03-01'
+    description: "Open multimodal Gemma family (1B\u201327B) with 128K context on larger sizes and 140+ language support."
+    capabilities:
+    - text-generation
+    - multimodal
+    license: Gemma Terms (weights)
+    license_type: weights
+    context_tokens: 131072
+    total_parameters: "1B\u201327B (series)"
+    pricing: []
+    sources:
+    - name: Hugging Face google/gemma-3-27b-it
+      url: https://huggingface.co/google/gemma-3-27b-it
+      retrieved_at: '2026-12-06T00:00:00Z'
+    last_checked_at: '2026-12-06T00:00:00Z'
+  - id: phi-4
+    name: Phi-4
+    provider: Microsoft
+    announcement_date: '2024-12-11'
+    release_date: null
+    description: 14B dense text-generation model focused on complex reasoning; MIT licensed weights.
+    capabilities:
+    - text-generation
+    - reasoning
+    license: MIT (weights)
+    license_type: weights
+    context_tokens: 16384
+    total_parameters: 14B
+    pricing: []
+    sources:
+    - name: Hugging Face microsoft/phi-4
+      url: https://huggingface.co/microsoft/phi-4
+      retrieved_at: '2026-12-06T00:00:00Z'
+    last_checked_at: '2026-12-06T00:00:00Z'
+  - id: kimi-k2
+    name: Kimi K2
+    provider: Moonshot AI
+    announcement_date: '2025-07-11'
+    release_date: null
+    description: Open-weight 1T-parameter MoE agentic model with 128K context, optimised for tool use and coding.
+    capabilities:
+    - text-generation
+    - code
+    - reasoning
+    license: Modified MIT (weights)
+    license_type: weights
+    context_tokens: 131072
+    total_parameters: 1T total / 32B active
+    pricing: []
+    sources:
+    - name: Hugging Face moonshotai/Kimi-K2-Instruct
+      url: https://huggingface.co/moonshotai/Kimi-K2-Instruct
+      retrieved_at: '2026-12-06T00:00:00Z'
+    last_checked_at: '2026-12-06T00:00:00Z'
+  - id: glm-4-5
+    name: GLM-4.5
+    provider: Z.ai
+    announcement_date: '2025-07-20'
+    release_date: null
+    description: Open-weight hybrid reasoning MoE (355B-A32B) with 128K context; MIT licensed weights.
+    capabilities:
+    - text-generation
+    - reasoning
+    - code
+    license: MIT (weights)
+    license_type: weights
+    context_tokens: 131072
+    total_parameters: 355B total / 32B active
+    pricing: []
+    sources:
+    - name: Hugging Face zai-org/GLM-4.5
+      url: https://huggingface.co/zai-org/GLM-4.5
+      retrieved_at: '2026-12-06T00:00:00Z'
+    last_checked_at: '2026-12-06T00:00:00Z'

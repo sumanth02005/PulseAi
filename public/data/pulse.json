@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06T14:29:43.930093Z",
- "last_successful_update_at": "2026-12-06T14:08:53.752240Z",
+ "generated_at": "2026-12-06T16:43:42.555634Z",
+ "last_successful_update_at": "2026-12-06T16:43:42.555636Z",
  "counts": {
-  "models": 3,
+  "models": 13,
   "repos": 30,
   "articles": 40,
   "briefs": 1,
-  "activities": 4
+  "activities": 6
  },
  "models": [
   {
@@ -37,7 +37,7 @@
      "retrieved_at": "2026-12-06T00:00:00Z"
     }
    ],
-   "last_checked_at": "2026-12-06T14:08:53.752219Z"
+   "last_checked_at": "2026-12-06T16:43:42.555592Z"
   },
   {
    "id": "deepseek-v3",
@@ -62,7 +62,7 @@
      "retrieved_at": "2026-12-06T00:00:00Z"
     }
    ],
-   "last_checked_at": "2026-12-06T14:08:53.752231Z"
+   "last_checked_at": "2026-12-06T16:43:42.555603Z"
   },
   {
    "id": "llama4",
@@ -87,7 +87,276 @@
      "retrieved_at": "2026-12-06T00:00:00Z"
     }
    ],
-   "last_checked_at": "2026-12-06T14:08:53.752235Z"
+   "last_checked_at": "2026-12-06T16:43:42.555607Z"
+  },
+  {
+   "id": "gpt-5",
+   "name": "GPT-5",
+   "provider": "OpenAI",
+   "announcement_date": "2025-08-07",
+   "release_date": "2025-08-07",
+   "description": "OpenAI flagship reasoning model with unified thinking, coding and agentic capabilities.",
+   "capabilities": [
+    "text-generation",
+    "reasoning",
+    "code",
+    "multimodal"
+   ],
+   "license": "Proprietary (API)",
+   "license_type": "api",
+   "context_tokens": 400000,
+   "total_parameters": null,
+   "pricing": [],
+   "sources": [
+    {
+     "name": "OpenAI: Introducing GPT-5",
+     "url": "https://openai.com/index/introducing-gpt-5/",
+     "retrieved_at": "2026-12-06T00:00:00Z"
+    },
+    {
+     "name": "OpenAI GPT-5 API docs",
+     "url": "https://platform.openai.com/docs/models/gpt-5",
+     "retrieved_at": "2026-12-06T00:00:00Z"
+    }
+   ],
+   "last_checked_at": "2026-12-06T16:43:42.555610Z"
+  },
+  {
+   "id": "gpt-oss-120b",
+   "name": "gpt-oss-120b",
+   "provider": "OpenAI",
+   "announcement_date": "2025-08-04",
+   "release_date": "2025-08-04",
+   "description": "Open-weight reasoning MoE model from OpenAI, released under Apache-2.0.",
+   "capabilities": [
+    "text-generation",
+    "reasoning",
+    "code"
+   ],
+   "license": "Apache-2.0 (weights)",
+   "license_type": "weights",
+   "context_tokens": 131072,
+   "total_parameters": "117B total / ~5B active",
+   "pricing": [],
+   "sources": [
+    {
+     "name": "Hugging Face openai/gpt-oss-120b",
+     "url": "https://huggingface.co/openai/gpt-oss-120b",
+     "retrieved_at": "2026-12-06T00:00:00Z"
+    }
+   ],
+   "last_checked_at": "2026-12-06T16:43:42.555612Z"
+  },
+  {
+   "id": "claude-sonnet-4-5",
+   "name": "Claude Sonnet 4.5",
+   "provider": "Anthropic",
+   "announcement_date": "2025-09-29",
+   "release_date": "2025-09-29",
+   "description": "Anthropic frontier coding and agent model; 200K context standard, 1M in beta configuration.",
+   "capabilities": [
+    "text-generation",
+    "reasoning",
+    "code",
+    "multimodal"
+   ],
+   "license": "Proprietary (API)",
+   "license_type": "api",
+   "context_tokens": 200000,
+   "total_parameters": null,
+   "pricing": [],
+   "sources": [
+    {
+     "name": "Anthropic: Introducing Claude Sonnet 4.5",
+     "url": "https://www.anthropic.com/news/claude-sonnet-4-5",
+     "retrieved_at": "2026-12-06T00:00:00Z"
+    }
+   ],
+   "last_checked_at": "2026-12-06T16:43:42.555614Z"
+  },
+  {
+   "id": "gemini-2-5-pro",
+   "name": "Gemini 2.5 Pro",
+   "provider": "Google",
+   "announcement_date": "2025-06-17",
+   "release_date": "2025-06-17",
+   "description": "Google thinking model with 1M-token input window for long-context reasoning, code and multimodal tasks.",
+   "capabilities": [
+    "text-generation",
+    "reasoning",
+    "code",
+    "multimodal"
+   ],
+   "license": "Proprietary (API)",
+   "license_type": "api",
+   "context_tokens": 1048576,
+   "total_parameters": null,
+   "pricing": [],
+   "sources": [
+    {
+     "name": "Google AI: Gemini 2.5 Pro docs",
+     "url": "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-pro",
+     "retrieved_at": "2026-12-06T00:00:00Z"
+    },
+    {
+     "name": "Google DeepMind Gemini",
+     "url": "https://deepmind.google/technologies/gemini/",
+     "retrieved_at": "2026-12-06T00:00:00Z"
+    }
+   ],
+   "last_checked_at": "2026-12-06T16:43:42.555617Z"
+  },
+  {
+   "id": "deepseek-r1",
+   "name": "DeepSeek R1",
+   "provider": "DeepSeek",
+   "announcement_date": "2025-01-20",
+   "release_date": "2025-01-20",
+   "description": "Open-weight reasoning MoE trained with large-scale reinforcement learning; MIT licensed weights.",
+   "capabilities": [
+    "text-generation",
+    "reasoning"
+   ],
+   "license": "MIT (weights)",
+   "license_type": "weights",
+   "context_tokens": 131072,
+   "total_parameters": "671B total / 37B active",
+   "pricing": [],
+   "sources": [
+    {
+     "name": "Hugging Face deepseek-ai/DeepSeek-R1",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
+     "retrieved_at": "2026-12-06T00:00:00Z"
+    }
+   ],
+   "last_checked_at": "2026-12-06T16:43:42.555619Z"
+  },
+  {
+   "id": "mistral-large-3",
+   "name": "Mistral Large 3",
+   "provider": "Mistral AI",
+   "announcement_date": "2025-11-28",
+   "release_date": null,
+   "description": "Mistral flagship open-weight MoE under Apache-2.0 with a 256K context window.",
+   "capabilities": [
+    "text-generation",
+    "multimodal"
+   ],
+   "license": "Apache-2.0 (weights)",
+   "license_type": "weights",
+   "context_tokens": 262144,
+   "total_parameters": "675B",
+   "pricing": [],
+   "sources": [
+    {
+     "name": "Hugging Face mistralai/Mistral-Large-3-675B-Instruct-2512",
+     "url": "https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512",
+     "retrieved_at": "2026-12-06T00:00:00Z"
+    }
+   ],
+   "last_checked_at": "2026-12-06T16:43:42.555622Z"
+  },
+  {
+   "id": "gemma-3",
+   "name": "Gemma 3",
+   "provider": "Google",
+   "announcement_date": "2025-03-01",
+   "release_date": "2025-03-01",
+   "description": "Open multimodal Gemma family (1B–27B) with 128K context on larger sizes and 140+ language support.",
+   "capabilities": [
+    "text-generation",
+    "multimodal"
+   ],
+   "license": "Gemma Terms (weights)",
+   "license_type": "weights",
+   "context_tokens": 131072,
+   "total_parameters": "1B–27B (series)",
+   "pricing": [],
+   "sources": [
+    {
+     "name": "Hugging Face google/gemma-3-27b-it",
+     "url": "https://huggingface.co/google/gemma-3-27b-it",
+     "retrieved_at": "2026-12-06T00:00:00Z"
+    }
+   ],
+   "last_checked_at": "2026-12-06T16:43:42.555624Z"
+  },
+  {
+   "id": "phi-4",
+   "name": "Phi-4",
+   "provider": "Microsoft",
+   "announcement_date": "2024-12-11",
+   "release_date": null,
+   "description": "14B dense text-generation model focused on complex reasoning; MIT licensed weights.",
+   "capabilities": [
+    "text-generation",
+    "reasoning"
+   ],
+   "license": "MIT (weights)",
+   "license_type": "weights",
+   "context_tokens": 16384,
+   "total_parameters": "14B",
+   "pricing": [],
+   "sources": [
+    {
+     "name": "Hugging Face microsoft/phi-4",
+     "url": "https://huggingface.co/microsoft/phi-4",
+     "retrieved_at": "2026-12-06T00:00:00Z"
+    }
+   ],
+   "last_checked_at": "2026-12-06T16:43:42.555626Z"
+  },
+  {
+   "id": "kimi-k2",
+   "name": "Kimi K2",
+   "provider": "Moonshot AI",
+   "announcement_date": "2025-07-11",
+   "release_date": null,
+   "description": "Open-weight 1T-parameter MoE agentic model with 128K context, optimised for tool use and coding.",
+   "capabilities": [
+    "text-generation",
+    "code",
+    "reasoning"
+   ],
+   "license": "Modified MIT (weights)",
+   "license_type": "weights",
+   "context_tokens": 131072,
+   "total_parameters": "1T total / 32B active",
+   "pricing": [],
+   "sources": [
+    {
+     "name": "Hugging Face moonshotai/Kimi-K2-Instruct",
+     "url": "https://huggingface.co/moonshotai/Kimi-K2-Instruct",
+     "retrieved_at": "2026-12-06T00:00:00Z"
+    }
+   ],
+   "last_checked_at": "2026-12-06T16:43:42.555629Z"
+  },
+  {
+   "id": "glm-4-5",
+   "name": "GLM-4.5",
+   "provider": "Z.ai",
+   "announcement_date": "2025-07-20",
+   "release_date": null,
+   "description": "Open-weight hybrid reasoning MoE (355B-A32B) with 128K context; MIT licensed weights.",
+   "capabilities": [
+    "text-generation",
+    "reasoning",
+    "code"
+   ],
+   "license": "MIT (weights)",
+   "license_type": "weights",
+   "context_tokens": 131072,
+   "total_parameters": "355B total / 32B active",
+   "pricing": [],
+   "sources": [
+    {
+     "name": "Hugging Face zai-org/GLM-4.5",
+     "url": "https://huggingface.co/zai-org/GLM-4.5",
+     "retrieved_at": "2026-12-06T00:00:00Z"
+    }
+   ],
+   "last_checked_at": "2026-12-06T16:43:42.555631Z"
   }
  ],
  "repos": [
@@ -96,7 +365,7 @@
    "full_name": "affaan-m/ECC",
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "url": "https://github.com/affaan-m/ECC",
-   "stars": 317430,
+   "stars": 317512,
    "language": "JavaScript",
    "topics": [
     "ai-agents",
@@ -108,10 +377,10 @@
     "mcp",
     "productivity"
    ],
-   "updated_at": "2026-12-06T14:07:50Z",
-   "observed_at": "2026-12-06T14:08:50.147250Z",
+   "updated_at": "2026-12-06T16:42:03Z",
+   "observed_at": "2026-12-06T16:43:39.416558Z",
    "star_delta_24h": null,
-   "forks": 46493,
+   "forks": 46502,
    "owner_avatar": "https://avatars.githubusercontent.com/u/124439313?v=4"
   },
   {
@@ -119,7 +388,7 @@
    "full_name": "deepseek-ai/deepseek-harness",
    "description": "DeepSeek Harness: Everything is a Plugin.",
    "url": "https://github.com/deepseek-ai/deepseek-harness",
-   "stars": 291472,
+   "stars": 291520,
    "language": "TypeScript",
    "topics": [
     "ai-agents",
@@ -127,10 +396,10 @@
     "dsh",
     "dsh-plugin"
    ],
-   "updated_at": "2026-12-06T14:07:17Z",
-   "observed_at": "2026-12-06T14:08:50.921942Z",
+   "updated_at": "2026-12-06T16:43:17Z",
+   "observed_at": "2026-12-06T16:43:40.090283Z",
    "star_delta_24h": null,
-   "forks": 36589,
+   "forks": 36593,
    "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4"
   },
   {
@@ -138,7 +407,7 @@
    "full_name": "NousResearch/hermes-agent",
    "description": "The agent that grows with you",
    "url": "https://github.com/NousResearch/hermes-agent",
-   "stars": 268691,
+   "stars": 268717,
    "language": "Python",
    "topics": [
     "ai",
@@ -155,10 +424,10 @@
     "nous-research",
     "openai"
    ],
-   "updated_at": "2026-12-06T14:07:50Z",
-   "observed_at": "2026-12-06T14:08:50.147274Z",
+   "updated_at": "2026-12-06T16:33:37Z",
+   "observed_at": "2026-12-06T16:43:39.416579Z",
    "star_delta_24h": null,
-   "forks": 61250,
+   "forks": 61256,
    "owner_avatar": "https://avatars.githubusercontent.com/u/134168893?v=4"
   },
   {
@@ -166,7 +435,7 @@
    "full_name": "firecrawl/firecrawl",
    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
    "url": "https://github.com/firecrawl/firecrawl",
-   "stars": 217446,
+   "stars": 217492,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -189,10 +458,10 @@
     "web-search",
     "webscraping"
    ],
-   "updated_at": "2026-12-06T14:07:55Z",
-   "observed_at": "2026-12-06T14:08:50.147280Z",
+   "updated_at": "2026-12-06T16:40:21Z",
+   "observed_at": "2026-12-06T16:43:39.416585Z",
    "star_delta_24h": null,
-   "forks": 11653,
+   "forks": 11656,
    "owner_avatar": "https://avatars.githubusercontent.com/u/135057108?v=4"
   },
   {
@@ -200,7 +469,7 @@
    "full_name": "DietrichGebert/ponytail",
    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
    "url": "https://github.com/DietrichGebert/ponytail",
-   "stars": 205715,
+   "stars": 205796,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -214,10 +483,10 @@
     "prompt-engineering",
     "yagni"
    ],
-   "updated_at": "2026-12-06T14:01:47Z",
-   "observed_at": "2026-12-06T14:08:50.147284Z",
+   "updated_at": "2026-12-06T16:43:17Z",
+   "observed_at": "2026-12-06T16:43:39.416589Z",
    "star_delta_24h": null,
-   "forks": 11861,
+   "forks": 11866,
    "owner_avatar": "https://avatars.githubusercontent.com/u/137048761?v=4"
   },
   {
@@ -225,7 +494,7 @@
    "full_name": "ollama/ollama",
    "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
    "url": "https://github.com/ollama/ollama",
-   "stars": 189343,
+   "stars": 189358,
    "language": "Go",
    "topics": [
     "deepseek",
@@ -243,10 +512,10 @@
     "ollama",
     "qwen"
    ],
-   "updated_at": "2026-12-06T14:07:09Z",
-   "observed_at": "2026-12-06T14:08:50.147288Z",
+   "updated_at": "2026-12-06T16:21:00Z",
+   "observed_at": "2026-12-06T16:43:39.416592Z",
    "star_delta_24h": null,
-   "forks": 19433,
+   "forks": 19434,
    "owner_avatar": "https://avatars.githubusercontent.com/u/151674099?v=4"
   },
   {
@@ -254,7 +523,7 @@
    "full_name": "Significant-Gravitas/AutoGPT",
    "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
    "url": "https://github.com/Significant-Gravitas/AutoGPT",
-   "stars": 188301,
+   "stars": 188306,
    "language": "Python",
    "topics": [
     "agentic-ai",
@@ -278,8 +547,8 @@
     "self-hosted",
     "workflow-automation"
    ],
-   "updated_at": "2026-12-06T13:55:58Z",
-   "observed_at": "2026-12-06T14:08:50.147291Z",
+   "updated_at": "2026-12-06T15:21:03Z",
+   "observed_at": "2026-12-06T16:43:39.416596Z",
    "star_delta_24h": null,
    "forks": 45819,
    "owner_avatar": "https://avatars.githubusercontent.com/u/130738209?v=4"
@@ -289,7 +558,7 @@
    "full_name": "f/prompts.chat",
    "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
    "url": "https://github.com/f/prompts.chat",
-   "stars": 179352,
+   "stars": 179358,
    "language": "MDX",
    "topics": [
     "ai",
@@ -311,8 +580,8 @@
     "prompts-chat",
     "typescript"
    ],
-   "updated_at": "2026-12-06T13:28:13Z",
-   "observed_at": "2026-12-06T14:08:50.147294Z",
+   "updated_at": "2026-12-06T16:40:27Z",
+   "observed_at": "2026-12-06T16:43:39.416599Z",
    "star_delta_24h": null,
    "forks": 22800,
    "owner_avatar": "https://avatars.githubusercontent.com/u/196477?v=4"
@@ -322,7 +591,7 @@
    "full_name": "huggingface/transformers",
    "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
    "url": "https://github.com/huggingface/transformers",
-   "stars": 169683,
+   "stars": 169688,
    "language": "Python",
    "topics": [
     "audio",
@@ -345,10 +614,10 @@
     "transformer",
     "vlm"
    ],
-   "updated_at": "2026-12-06T14:04:36Z",
-   "observed_at": "2026-12-06T14:08:50.147297Z",
+   "updated_at": "2026-12-06T15:56:47Z",
+   "observed_at": "2026-12-06T16:43:39.416602Z",
    "star_delta_24h": null,
-   "forks": 35419,
+   "forks": 35422,
    "owner_avatar": "https://avatars.githubusercontent.com/u/25720743?v=4"
   },
   {
@@ -356,7 +625,7 @@
    "full_name": "langgenius/dify",
    "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
    "url": "https://github.com/langgenius/dify",
-   "stars": 162510,
+   "stars": 162514,
    "language": "Python",
    "topics": [
     "agent",
@@ -379,10 +648,10 @@
     "skills",
     "workflow"
    ],
-   "updated_at": "2026-12-06T14:01:52Z",
-   "observed_at": "2026-12-06T14:08:50.147300Z",
+   "updated_at": "2026-12-06T16:27:34Z",
+   "observed_at": "2026-12-06T16:43:39.416606Z",
    "star_delta_24h": null,
-   "forks": 25675,
+   "forks": 25677,
    "owner_avatar": "https://avatars.githubusercontent.com/u/127165244?v=4"
   },
   {
@@ -390,7 +659,7 @@
    "full_name": "open-webui/open-webui",
    "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
    "url": "https://github.com/open-webui/open-webui",
-   "stars": 160353,
+   "stars": 160365,
    "language": "Svelte",
    "topics": [
     "ai",
@@ -409,10 +678,10 @@
     "ui",
     "webui"
    ],
-   "updated_at": "2026-12-06T14:01:03Z",
-   "observed_at": "2026-12-06T14:08:50.147303Z",
+   "updated_at": "2026-12-06T16:27:41Z",
+   "observed_at": "2026-12-06T16:43:39.416609Z",
    "star_delta_24h": null,
-   "forks": 23275,
+   "forks": 23277,
    "owner_avatar": "https://avatars.githubusercontent.com/u/158137808?v=4"
   },
   {
@@ -420,7 +689,7 @@
    "full_name": "stablyai/orca",
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "url": "https://github.com/stablyai/orca",
-   "stars": 159505,
+   "stars": 159777,
    "language": "TypeScript",
    "topics": [
     "agent-ide",
@@ -444,10 +713,10 @@
     "worktrees",
     "yc-backed"
    ],
-   "updated_at": "2026-12-06T14:08:47Z",
-   "observed_at": "2026-12-06T14:08:50.921962Z",
+   "updated_at": "2026-12-06T16:43:23Z",
+   "observed_at": "2026-12-06T16:43:40.090304Z",
    "star_delta_24h": null,
-   "forks": 10292,
+   "forks": 10303,
    "owner_avatar": "https://avatars.githubusercontent.com/u/127256420?v=4"
   },
   {
@@ -455,7 +724,7 @@
    "full_name": "Graphify-Labs/graphify",
    "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
    "url": "https://github.com/Graphify-Labs/graphify",
-   "stars": 157631,
+   "stars": 157709,
    "language": "Python",
    "topics": [
     "ai-agents",
@@ -479,10 +748,10 @@
     "skills",
     "tree-sitter"
    ],
-   "updated_at": "2026-12-06T14:08:24Z",
-   "observed_at": "2026-12-06T14:08:50.147307Z",
+   "updated_at": "2026-12-06T16:43:09Z",
+   "observed_at": "2026-12-06T16:43:39.416612Z",
    "star_delta_24h": null,
-   "forks": 15170,
+   "forks": 15175,
    "owner_avatar": "https://avatars.githubusercontent.com/u/297659074?v=4"
   },
   {
@@ -490,7 +759,7 @@
    "full_name": "langchain-ai/langchain",
    "description": "The agent engineering platform.",
    "url": "https://github.com/langchain-ai/langchain",
-   "stars": 150446,
+   "stars": 150447,
    "language": "Python",
    "topics": [
     "agents",
@@ -514,10 +783,10 @@
     "rag",
     "typescript"
    ],
-   "updated_at": "2026-12-06T13:58:27Z",
-   "observed_at": "2026-12-06T14:08:50.147312Z",
+   "updated_at": "2026-12-06T16:37:01Z",
+   "observed_at": "2026-12-06T16:43:39.416616Z",
    "star_delta_24h": null,
-   "forks": 25245,
+   "forks": 25246,
    "owner_avatar": "https://avatars.githubusercontent.com/u/126733545?v=4"
   },
   {
@@ -525,7 +794,7 @@
    "full_name": "harry0703/MoneyPrinterTurbo",
    "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
    "url": "https://github.com/harry0703/MoneyPrinterTurbo",
-   "stars": 147804,
+   "stars": 147915,
    "language": "Python",
    "topics": [
     "ai-video-generator",
@@ -543,10 +812,10 @@
     "workflow-automation",
     "youtube-shorts"
    ],
-   "updated_at": "2026-12-06T14:06:20Z",
-   "observed_at": "2026-12-06T14:08:50.147316Z",
+   "updated_at": "2026-12-06T16:43:21Z",
+   "observed_at": "2026-12-06T16:43:39.416619Z",
    "star_delta_24h": null,
-   "forks": 23881,
+   "forks": 23895,
    "owner_avatar": "https://avatars.githubusercontent.com/u/4928832?v=4"
   },
   {
@@ -554,7 +823,7 @@
    "full_name": "Shubhamsaboo/awesome-llm-apps",
    "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
    "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-   "stars": 147052,
+   "stars": 147062,
    "language": "Python",
    "topics": [
     "agents",
@@ -562,10 +831,10 @@
     "python",
     "rag"
    ],
-   "updated_at": "2026-12-06T13:54:45Z",
-   "observed_at": "2026-12-06T14:08:51.601731Z",
+   "updated_at": "2026-12-06T16:34:19Z",
+   "observed_at": "2026-12-06T16:43:40.778563Z",
    "star_delta_24h": null,
-   "forks": 21714,
+   "forks": 21716,
    "owner_avatar": "https://avatars.githubusercontent.com/u/31396011?v=4"
   },
   {
@@ -573,7 +842,7 @@
    "full_name": "garrytan/gstack",
    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
    "url": "https://github.com/garrytan/gstack",
-   "stars": 142669,
+   "stars": 142681,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -582,10 +851,10 @@
     "code-review",
     "codex"
    ],
-   "updated_at": "2026-12-06T14:01:47Z",
-   "observed_at": "2026-12-06T14:08:50.921967Z",
+   "updated_at": "2026-12-06T16:34:38Z",
+   "observed_at": "2026-12-06T16:43:40.090308Z",
    "star_delta_24h": null,
-   "forks": 21242,
+   "forks": 21243,
    "owner_avatar": "https://avatars.githubusercontent.com/u/19957?v=4"
   },
   {
@@ -593,7 +862,7 @@
    "full_name": "TauricResearch/TradingAgents",
    "description": "TradingAgents: Towards Agentic Finance Research",
    "url": "https://github.com/TauricResearch/TradingAgents",
-   "stars": 125555,
+   "stars": 125575,
    "language": "TypeScript",
    "topics": [
     "agent",
@@ -602,10 +871,10 @@
     "multiagent",
     "trading"
    ],
-   "updated_at": "2026-12-06T14:07:27Z",
-   "observed_at": "2026-12-06T14:08:50.147319Z",
+   "updated_at": "2026-12-06T16:35:02Z",
+   "observed_at": "2026-12-06T16:43:39.416622Z",
    "star_delta_24h": null,
-   "forks": 24017,
+   "forks": 24019,
    "owner_avatar": "https://avatars.githubusercontent.com/u/192884433?v=4"
   },
   {
@@ -613,7 +882,7 @@
    "full_name": "JuliusBrussee/caveman",
    "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
    "url": "https://github.com/JuliusBrussee/caveman",
-   "stars": 125180,
+   "stars": 125208,
    "language": "Go",
    "topics": [
     "ai",
@@ -627,10 +896,10 @@
     "skill",
     "tokens"
    ],
-   "updated_at": "2026-12-06T14:02:52Z",
-   "observed_at": "2026-12-06T14:08:50.147323Z",
+   "updated_at": "2026-12-06T16:39:14Z",
+   "observed_at": "2026-12-06T16:43:39.416625Z",
    "star_delta_24h": null,
-   "forks": 7350,
+   "forks": 7348,
    "owner_avatar": "https://avatars.githubusercontent.com/u/104168679?v=4"
   },
   {
@@ -638,7 +907,7 @@
    "full_name": "thedotmack/claude-mem",
    "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
    "url": "https://github.com/thedotmack/claude-mem",
-   "stars": 121949,
+   "stars": 121966,
    "language": "TypeScript",
    "topics": [
     "ai",
@@ -662,8 +931,8 @@
     "sqlite",
     "supermemory"
    ],
-   "updated_at": "2026-12-06T14:08:14Z",
-   "observed_at": "2026-12-06T14:08:51.601750Z",
+   "updated_at": "2026-12-06T16:26:17Z",
+   "observed_at": "2026-12-06T16:43:40.778582Z",
    "star_delta_24h": null,
    "forks": 10637,
    "owner_avatar": "https://avatars.githubusercontent.com/u/683968?v=4"
@@ -673,7 +942,7 @@
    "full_name": "vllm-project/vllm",
    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
    "url": "https://github.com/vllm-project/vllm",
-   "stars": 98313,
+   "stars": 98320,
    "language": "Python",
    "topics": [
     "amd",
@@ -697,10 +966,10 @@
     "tpu",
     "transformer"
    ],
-   "updated_at": "2026-12-06T14:07:24Z",
-   "observed_at": "2026-12-06T14:08:52.208045Z",
+   "updated_at": "2026-12-06T15:30:37Z",
+   "observed_at": "2026-12-06T16:43:41.371526Z",
    "star_delta_24h": null,
-   "forks": 25787,
+   "forks": 25792,
    "owner_avatar": "https://avatars.githubusercontent.com/u/136984999?v=4"
   },
   {
@@ -708,7 +977,7 @@
    "full_name": "infiniflow/ragflow",
    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
    "url": "https://github.com/infiniflow/ragflow",
-   "stars": 95225,
+   "stars": 95231,
    "language": "Go",
    "topics": [
     "agent-harness",
@@ -728,8 +997,8 @@
     "retrieval-harness",
     "search-harness"
    ],
-   "updated_at": "2026-12-06T13:55:39Z",
-   "observed_at": "2026-12-06T14:08:51.601754Z",
+   "updated_at": "2026-12-06T16:42:20Z",
+   "observed_at": "2026-12-06T16:43:40.778586Z",
    "star_delta_24h": null,
    "forks": 11521,
    "owner_avatar": "https://avatars.githubusercontent.com/u/69962740?v=4"
@@ -739,7 +1008,7 @@
    "full_name": "PaddlePaddle/PaddleOCR",
    "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
    "url": "https://github.com/PaddlePaddle/PaddleOCR",
-   "stars": 93868,
+   "stars": 93869,
    "language": "Python",
    "topics": [
     "ai4science",
@@ -756,8 +1025,8 @@
     "pp-structure",
     "rag"
    ],
-   "updated_at": "2026-12-06T14:07:25Z",
-   "observed_at": "2026-12-06T14:08:51.601758Z",
+   "updated_at": "2026-12-06T15:54:12Z",
+   "observed_at": "2026-12-06T16:43:40.778594Z",
    "star_delta_24h": null,
    "forks": 11767,
    "owner_avatar": "https://avatars.githubusercontent.com/u/23534030?v=4"
@@ -767,7 +1036,7 @@
    "full_name": "datawhalechina/hello-agents",
    "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
    "url": "https://github.com/datawhalechina/hello-agents",
-   "stars": 88856,
+   "stars": 88931,
    "language": "Python",
    "topics": [
     "agent",
@@ -775,10 +1044,10 @@
     "rag",
     "tutorial"
    ],
-   "updated_at": "2026-12-06T14:05:16Z",
-   "observed_at": "2026-12-06T14:08:51.601761Z",
+   "updated_at": "2026-12-06T16:42:14Z",
+   "observed_at": "2026-12-06T16:43:40.778598Z",
    "star_delta_24h": null,
-   "forks": 11115,
+   "forks": 11121,
    "owner_avatar": "https://avatars.githubusercontent.com/u/46047812?v=4"
   },
   {
@@ -786,7 +1055,7 @@
    "full_name": "unclecode/crawl4ai",
    "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
    "url": "https://github.com/unclecode/crawl4ai",
-   "stars": 88563,
+   "stars": 88567,
    "language": "Python",
    "topics": [
     "ai",
@@ -806,10 +1075,10 @@
     "web-crawling",
     "web-scraping"
    ],
-   "updated_at": "2026-12-06T13:46:52Z",
-   "observed_at": "2026-12-06T14:08:51.601764Z",
+   "updated_at": "2026-12-06T16:36:06Z",
+   "observed_at": "2026-12-06T16:43:40.778601Z",
    "star_delta_24h": null,
-   "forks": 9250,
+   "forks": 9249,
    "owner_avatar": "https://avatars.githubusercontent.com/u/12494079?v=4"
   },
   {
@@ -817,7 +1086,7 @@
    "full_name": "headroomlabs-ai/headroom",
    "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
    "url": "https://github.com/headroomlabs-ai/headroom",
-   "stars": 81608,
+   "stars": 81619,
    "language": "Python",
    "topics": [
     "agent",
@@ -841,8 +1110,8 @@
     "tokens",
     "typescript"
    ],
-   "updated_at": "2026-12-06T14:03:53Z",
-   "observed_at": "2026-12-06T14:08:51.601767Z",
+   "updated_at": "2026-12-06T16:43:31Z",
+   "observed_at": "2026-12-06T16:43:40.778605Z",
    "star_delta_24h": null,
    "forks": 6445,
    "owner_avatar": "https://avatars.githubusercontent.com/u/294291659?v=4"
@@ -852,7 +1121,7 @@
    "full_name": "ultralytics/yolov5",
    "description": "Ultralytics YOLOv5 in PyTorch for object detection, instance segmentation, classification, training, and export.",
    "url": "https://github.com/ultralytics/yolov5",
-   "stars": 58359,
+   "stars": 58358,
    "language": "Python",
    "topics": [
     "computer-vision",
@@ -872,8 +1141,8 @@
     "yolo",
     "yolov5"
    ],
-   "updated_at": "2026-12-06T13:00:22Z",
-   "observed_at": "2026-12-06T14:08:52.208066Z",
+   "updated_at": "2026-12-06T14:24:08Z",
+   "observed_at": "2026-12-06T16:43:41.371547Z",
    "star_delta_24h": null,
    "forks": 17427,
    "owner_avatar": "https://avatars.githubusercontent.com/u/26833451?v=4"
@@ -883,7 +1152,7 @@
    "full_name": "ggml-org/whisper.cpp",
    "description": "Port of OpenAI's Whisper model in C/C++",
    "url": "https://github.com/ggml-org/whisper.cpp",
-   "stars": 55949,
+   "stars": 55950,
    "language": "C++",
    "topics": [
     "inference",
@@ -893,10 +1162,10 @@
     "transformer",
     "whisper"
    ],
-   "updated_at": "2026-12-06T13:25:22Z",
-   "observed_at": "2026-12-06T14:08:52.208070Z",
+   "updated_at": "2026-12-06T15:28:07Z",
+   "observed_at": "2026-12-06T16:43:41.371552Z",
    "star_delta_24h": null,
-   "forks": 6402,
+   "forks": 6403,
    "owner_avatar": "https://avatars.githubusercontent.com/u/134263123?v=4"
   },
   {
@@ -904,7 +1173,7 @@
    "full_name": "deepspeedai/DeepSpeed",
    "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
    "url": "https://github.com/deepspeedai/DeepSpeed",
-   "stars": 43389,
+   "stars": 43390,
    "language": "Python",
    "topics": [
     "billion-parameters",
@@ -921,8 +1190,8 @@
     "trillion-parameters",
     "zero"
    ],
-   "updated_at": "2026-12-06T14:06:19Z",
-   "observed_at": "2026-12-06T14:08:52.208073Z",
+   "updated_at": "2026-12-06T16:41:03Z",
+   "observed_at": "2026-12-06T16:43:41.371555Z",
    "star_delta_24h": null,
    "forks": 5112,
    "owner_avatar": "https://avatars.githubusercontent.com/u/74068820?v=4"
@@ -949,13 +1218,25 @@
     "pipeline-parallelism"
    ],
    "updated_at": "2026-12-05T14:56:41Z",
-   "observed_at": "2026-12-06T14:08:52.208077Z",
+   "observed_at": "2026-12-06T16:43:41.371558Z",
    "star_delta_24h": null,
    "forks": 4481,
    "owner_avatar": "https://avatars.githubusercontent.com/u/88699314?v=4"
   }
  ],
  "articles": [
+  {
+   "id": "59c6f2f7c7dfd345",
+   "title": "YouTube is demonetizing AI music",
+   "category": "news",
+   "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' vo",
+   "source_name": "The Verge AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "published_at": "2026-12-06T16:21:15Z",
+   "event_date": null,
+   "collected_at": "2026-12-06T16:43:41.900854Z",
+   "is_preprint": false
+  },
   {
    "id": "f9c8f6bb2c9b4463",
    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -965,7 +1246,7 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
    "published_at": "2026-12-05T22:46:47Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.998249Z",
+   "collected_at": "2026-12-06T16:43:41.900887Z",
    "is_preprint": false
   },
   {
@@ -977,7 +1258,7 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
    "published_at": "2026-12-05T19:49:32Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.998283Z",
+   "collected_at": "2026-12-06T16:43:41.900916Z",
    "is_preprint": false
   },
   {
@@ -989,7 +1270,7 @@
    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
    "published_at": "2026-12-05T15:00:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.998314Z",
+   "collected_at": "2026-12-06T16:43:41.900946Z",
    "is_preprint": false
   },
   {
@@ -1001,7 +1282,7 @@
    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
    "published_at": "2026-12-05T09:00:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:53.492161Z",
+   "collected_at": "2026-12-06T16:43:42.375649Z",
    "is_preprint": false
   },
   {
@@ -1013,7 +1294,7 @@
    "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
    "published_at": "2026-12-04T18:45:03Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.998341Z",
+   "collected_at": "2026-12-06T16:43:41.900973Z",
    "is_preprint": false
   },
   {
@@ -1025,7 +1306,7 @@
    "url": "https://openai.com/index/expanding-ai-access-california-government",
    "published_at": "2026-12-04T16:00:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:53.492189Z",
+   "collected_at": "2026-12-06T16:43:42.375676Z",
    "is_preprint": false
   },
   {
@@ -1037,7 +1318,7 @@
    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
    "published_at": "2026-12-04T15:30:06Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.657171Z",
+   "collected_at": "2026-12-06T16:43:41.773199Z",
    "is_preprint": false
   },
   {
@@ -1049,7 +1330,7 @@
    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
    "published_at": "2026-12-04T13:57:34Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.998367Z",
+   "collected_at": "2026-12-06T16:43:41.901000Z",
    "is_preprint": false
   },
   {
@@ -1061,7 +1342,7 @@
    "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
    "published_at": "2026-12-04T13:10:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.942311Z",
+   "collected_at": "2026-12-06T16:43:41.854009Z",
    "is_preprint": false
   },
   {
@@ -1073,7 +1354,7 @@
    "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
    "published_at": "2026-12-04T12:00:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.998392Z",
+   "collected_at": "2026-12-06T16:43:41.901026Z",
    "is_preprint": false
   },
   {
@@ -1085,7 +1366,7 @@
    "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
    "published_at": "2026-12-04T10:00:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.942347Z",
+   "collected_at": "2026-12-06T16:43:41.854044Z",
    "is_preprint": false
   },
   {
@@ -1097,7 +1378,7 @@
    "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
    "published_at": "2026-12-04T10:00:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.942378Z",
+   "collected_at": "2026-12-06T16:43:41.854074Z",
    "is_preprint": false
   },
   {
@@ -1109,7 +1390,7 @@
    "url": "https://huggingface.co/blog/qwen4",
    "published_at": "2026-12-04T00:00:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.657200Z",
+   "collected_at": "2026-12-06T16:43:41.773226Z",
    "is_preprint": false
   },
   {
@@ -1121,7 +1402,7 @@
    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
    "published_at": "2026-12-04T00:00:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:53.492208Z",
+   "collected_at": "2026-12-06T16:43:42.375695Z",
    "is_preprint": false
   },
   {
@@ -1133,7 +1414,7 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
    "published_at": "2026-12-03T23:15:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.998417Z",
+   "collected_at": "2026-12-06T16:43:41.901051Z",
    "is_preprint": false
   },
   {
@@ -1145,7 +1426,7 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
    "published_at": "2026-12-03T22:59:14Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.998446Z",
+   "collected_at": "2026-12-06T16:43:41.901080Z",
    "is_preprint": false
   },
   {
@@ -1157,7 +1438,7 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
    "published_at": "2026-12-03T20:22:46Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.998488Z",
+   "collected_at": "2026-12-06T16:43:41.901105Z",
    "is_preprint": false
   },
   {
@@ -1169,7 +1450,7 @@
    "url": "https://arxiv.org/abs/2612.06322v1",
    "published_at": "2026-12-03T18:59:57Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.885463Z",
+   "collected_at": "2026-12-06T16:43:41.801744Z",
    "is_preprint": true
   },
   {
@@ -1181,7 +1462,7 @@
    "url": "https://arxiv.org/abs/2612.06318v1",
    "published_at": "2026-12-03T18:59:52Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.885551Z",
+   "collected_at": "2026-12-06T16:43:41.801804Z",
    "is_preprint": true
   },
   {
@@ -1193,7 +1474,7 @@
    "url": "https://arxiv.org/abs/2612.06312v1",
    "published_at": "2026-12-03T18:59:23Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.885608Z",
+   "collected_at": "2026-12-06T16:43:41.801859Z",
    "is_preprint": true
   },
   {
@@ -1205,7 +1486,7 @@
    "url": "https://arxiv.org/abs/2612.06308v1",
    "published_at": "2026-12-03T18:59:09Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.885657Z",
+   "collected_at": "2026-12-06T16:43:41.801908Z",
    "is_preprint": true
   },
   {
@@ -1217,7 +1498,7 @@
    "url": "https://arxiv.org/abs/2612.06304v1",
    "published_at": "2026-12-03T18:59:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.885726Z",
+   "collected_at": "2026-12-06T16:43:41.801974Z",
    "is_preprint": true
   },
   {
@@ -1229,7 +1510,7 @@
    "url": "https://arxiv.org/abs/2612.06302v1",
    "published_at": "2026-12-03T18:58:47Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.885804Z",
+   "collected_at": "2026-12-06T16:43:41.802051Z",
    "is_preprint": true
   },
   {
@@ -1241,7 +1522,7 @@
    "url": "https://arxiv.org/abs/2612.06297v1",
    "published_at": "2026-12-03T18:57:03Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.885880Z",
+   "collected_at": "2026-12-06T16:43:41.802125Z",
    "is_preprint": true
   },
   {
@@ -1253,7 +1534,7 @@
    "url": "https://arxiv.org/abs/2612.06293v1",
    "published_at": "2026-12-03T18:56:49Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.885966Z",
+   "collected_at": "2026-12-06T16:43:41.802209Z",
    "is_preprint": true
   },
   {
@@ -1265,7 +1546,7 @@
    "url": "https://arxiv.org/abs/2612.06285v1",
    "published_at": "2026-12-03T18:54:57Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.886054Z",
+   "collected_at": "2026-12-06T16:43:41.802296Z",
    "is_preprint": true
   },
   {
@@ -1277,7 +1558,7 @@
    "url": "https://arxiv.org/abs/2612.06259v1",
    "published_at": "2026-12-03T18:46:26Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.886111Z",
+   "collected_at": "2026-12-06T16:43:41.802352Z",
    "is_preprint": true
   },
   {
@@ -1289,7 +1570,7 @@
    "url": "https://arxiv.org/abs/2612.06243v1",
    "published_at": "2026-12-03T18:39:41Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.886178Z",
+   "collected_at": "2026-12-06T16:43:41.802417Z",
    "is_preprint": true
   },
   {
@@ -1301,20 +1582,8 @@
    "url": "https://arxiv.org/abs/2612.06225v1",
    "published_at": "2026-12-03T18:30:10Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.886243Z",
+   "collected_at": "2026-12-06T16:43:41.802491Z",
    "is_preprint": true
-  },
-  {
-   "id": "fedddc22261c7bf3",
-   "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-   "category": "news",
-   "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate ",
-   "source_name": "The Verge AI",
-   "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-   "published_at": "2026-12-03T18:00:00Z",
-   "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.998516Z",
-   "is_preprint": false
   },
   {
    "id": "c794660dc50f3523",
@@ -1325,7 +1594,7 @@
    "url": "https://huggingface.co/blog/allenai/molmo3",
    "published_at": "2026-12-03T15:55:32Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.657214Z",
+   "collected_at": "2026-12-06T16:43:41.773240Z",
    "is_preprint": false
   },
   {
@@ -1337,7 +1606,7 @@
    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
    "published_at": "2026-12-03T14:00:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.942406Z",
+   "collected_at": "2026-12-06T16:43:41.854102Z",
    "is_preprint": false
   },
   {
@@ -1349,7 +1618,7 @@
    "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
    "published_at": "2026-12-03T14:00:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.942432Z",
+   "collected_at": "2026-12-06T16:43:41.854128Z",
    "is_preprint": false
   },
   {
@@ -1361,7 +1630,7 @@
    "url": "https://openai.com/business/customer-stories/intuit",
    "published_at": "2026-12-03T14:00:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:53.492253Z",
+   "collected_at": "2026-12-06T16:43:42.375731Z",
    "is_preprint": false
   },
   {
@@ -1373,7 +1642,7 @@
    "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
    "published_at": "2026-12-03T13:10:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.942460Z",
+   "collected_at": "2026-12-06T16:43:41.854157Z",
    "is_preprint": false
   },
   {
@@ -1385,7 +1654,7 @@
    "url": "https://openai.com/index/how-we-measure-alignment",
    "published_at": "2026-12-03T12:00:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:53.492226Z",
+   "collected_at": "2026-12-06T16:43:42.375714Z",
    "is_preprint": false
   },
   {
@@ -1397,7 +1666,7 @@
    "url": "https://openai.com/business/customer-stories/pillsbury",
    "published_at": "2026-12-03T08:00:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:53.492272Z",
+   "collected_at": "2026-12-06T16:43:42.375751Z",
    "is_preprint": false
   },
   {
@@ -1409,7 +1678,7 @@
    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
    "published_at": "2026-12-03T05:01:31Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:52.657226Z",
+   "collected_at": "2026-12-06T16:43:41.773251Z",
    "is_preprint": false
   },
   {
@@ -1421,7 +1690,7 @@
    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
    "published_at": "2026-12-02T20:00:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:53.492289Z",
+   "collected_at": "2026-12-06T16:43:42.375768Z",
    "is_preprint": false
   },
   {
@@ -1433,7 +1702,7 @@
    "url": "https://openai.com/business/customer-stories/leave-a-nest",
    "published_at": "2026-12-02T20:00:00Z",
    "event_date": null,
-   "collected_at": "2026-12-06T14:08:53.492309Z",
+   "collected_at": "2026-12-06T16:43:42.375788Z",
    "is_preprint": false
   }
  ],
@@ -1497,6 +1766,46 @@
  ],
  "activities": [
   {
+   "id": "act-2026-12-06-13280f",
+   "run_id": "publish-321b606d",
+   "task_type": "collection",
+   "started_at": "2026-12-06T16:43:38.672884Z",
+   "finished_at": "2026-12-06T16:43:42.556115Z",
+   "status": "success",
+   "action_summary": "Collected 30 repos, 40 articles, 13 curated models. Health: GitHub API=ok, Hugging Face Blog=ok, arXiv cs.AI=ok, MIT Technology Review AI=ok, The Verge AI=ok, OpenAI=ok, Google DeepMind=ok",
+   "evidence_links": [
+    {
+     "label": "GitHub API",
+     "url": "https://api.github.com"
+    }
+   ],
+   "metrics": {
+    "repos": 30,
+    "articles": 40,
+    "models": 13
+   }
+  },
+  {
+   "id": "act-2026-12-06-cb186e",
+   "run_id": "publish-07a4d2e9",
+   "task_type": "collection",
+   "started_at": "2026-12-06T16:40:15.639410Z",
+   "finished_at": "2026-12-06T16:40:19.957731Z",
+   "status": "success",
+   "action_summary": "Collected 30 repos, 40 articles, 3 curated models. Health: GitHub API=ok, Hugging Face Blog=ok, arXiv cs.AI=ok, MIT Technology Review AI=ok, The Verge AI=ok, OpenAI=ok, Google DeepMind=ok",
+   "evidence_links": [
+    {
+     "label": "GitHub API",
+     "url": "https://api.github.com"
+    }
+   ],
+   "metrics": {
+    "repos": 30,
+    "articles": 40,
+    "models": 3
+   }
+  },
+  {
    "id": "act-2026-12-06-ab1e35",
    "run_id": "job-98eeb6ef",
    "task_type": "timezone-ist",
@@ -1555,43 +1864,43 @@
    "name": "GitHub API",
    "status": "ok",
    "detail": "30 repos",
-   "checked_at": "2026-12-06T14:08:52.209943Z"
+   "checked_at": "2026-12-06T16:43:41.373982Z"
   },
   {
    "name": "Hugging Face Blog",
    "status": "ok",
    "detail": "928 entries",
-   "checked_at": "2026-12-06T14:08:52.657316Z"
+   "checked_at": "2026-12-06T16:43:41.773341Z"
   },
   {
    "name": "arXiv cs.AI",
    "status": "ok",
    "detail": "12 entries",
-   "checked_at": "2026-12-06T14:08:52.886249Z"
+   "checked_at": "2026-12-06T16:43:41.802497Z"
   },
   {
    "name": "MIT Technology Review AI",
    "status": "ok",
    "detail": "10 entries",
-   "checked_at": "2026-12-06T14:08:52.942599Z"
+   "checked_at": "2026-12-06T16:43:41.854294Z"
   },
   {
    "name": "The Verge AI",
    "status": "ok",
    "detail": "10 entries",
-   "checked_at": "2026-12-06T14:08:52.998520Z"
+   "checked_at": "2026-12-06T16:43:41.901110Z"
   },
   {
    "name": "OpenAI",
    "status": "ok",
    "detail": "1447 entries",
-   "checked_at": "2026-12-06T14:08:53.492384Z"
+   "checked_at": "2026-12-06T16:43:42.375873Z"
   },
   {
    "name": "Google DeepMind",
    "status": "ok",
    "detail": "100 entries",
-   "checked_at": "2026-12-06T14:08:53.750925Z"
+   "checked_at": "2026-12-06T16:43:42.554367Z"
   }
  ]
 }
